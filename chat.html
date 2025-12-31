@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Social Media Chat UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Chats</h2>
+
+    <div class="user active">
+      <span class="status online"></span>
+      <div>
+        <h4>Alice</h4>
+        <p>Hey! How are you?</p>
+      </div>
+    </div>
+
+    <div class="user">
+      <span class="status"></span>
+      <div>
+        <h4>John</h4>
+        <p>Let’s meet tomorrow</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Chat Window -->
+  <section class="chat-window">
+    <header class="chat-header">
+      <h3>Alice</h3>
+      <span class="online-text">Online</span>
+    </header>
+
+    <div class="messages">
+      <div class="message received">Hey! 👋</div>
+      <div class="message sent">Hi! I'm good, you?</div>
+      <div class="message received">Doing great 😄</div>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" placeholder="Type a message..." />
+      <button>Send</button>
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>
