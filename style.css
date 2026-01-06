@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-app {
+  display: flex;
+  width: 100vw;
+  max-width: 900px;
+  height: 100vh;
+  background: #ffffff;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.sidebar {
+  width: 30%;
+  background: #f1f5ff;
+  padding: 15px;
+  border-right: 1px solid #dce3ff;
+}
+
+.sidebar h2 {
+  color: #4f6ef7;
+  margin-bottom: 15px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.user:hover,
+.user.active {
+  background: #dfe7ff;
+}
+
+.user h4 {
+  font-size: 14px;
+  color: #333;
+}
+
+.user p {
+  font-size: 12px;
+  color: #777;
+}
+
+.status {
+  width: 10px;
+  height: 10px;
+  background: gray;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.status.online {
+  background: #2ecc71;
+}
+
+.chat-window {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  padding: 15px;
+  background: linear-gradient(90deg, #4f6ef7, #6a82fb);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f4f7ff;
+  display: flex;
+  flex-direction: column;
+}
+
+.message {
+  max-width: 65%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Received Message (LEFT) */
+.received {
+  background: #ffffff;
+  color: #333;
+  align-self: flex-start;
+  border-top-left-radius: 0;
+}
+
+/* Sent Message (RIGHT) */
+.sent {
+  background: #4f6ef7;
+  color: white;
+  align-self: flex-end;
+  border-top-right-radius: 0;
+}
+
+/* Input Area */
+.chat-input {
+  display: flex;
+  padding: 12px;
+  background: #ffffff;
+  border-top: 1px solid #e0e0e0;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.chat-input button {
+  margin-left: 10px;
+  padding: 12px 18px;
+  background: #4f6ef7;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chat-input button:hover {
+  background: #3b5bdb;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  .chat-window {
+    width: 100%;
+  }
+}
